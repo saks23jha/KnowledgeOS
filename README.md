@@ -123,30 +123,3 @@ Week7_v2/
     └── data/           # raw/, chunks/, embeddings/, index/, images/
 ```
 
-## Evaluation
-
-Faithfulness is the average, over answer sentences, of each sentence's highest cosine similarity to any context sentence. A score below 0.45 raises the hallucination flag. This is a similarity-based estimate, not a guarantee of factual correctness.
-
-## Limitations
-
-- English only
-- One PDF per session
-- The faithfulness evaluator uses the same embedding model as the retriever
-- BLIP captions can be imprecise
-- Requires an internet connection for the Groq API
-
-## Future Work
-
-- DOCX, TXT, Markdown and HTML support
-- Multi-document querying
-- Cross-encoder reranking
-- Multilingual support and voice input
-- User authentication
-- Deployment to Streamlit Community Cloud or Hugging Face Spaces
-
-## Author
-
-**Sakshi Jha** (Roll No. 2215001553)
-B.Tech, Computer Science and Engineering, GLA University, Mathura
-
-**Guide:** Mr. Pradeep Kumar Pandey, Web and AI Project Lead, Hestabit Technologies Pvt. Ltd.
